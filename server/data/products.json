@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p1",
+    "title": "Black Formal Dress",
+    "price": 1799,
+    "brand": "Mode",
+    "category": "Apparel",
+    "color": "black",
+    "tags": ["formal", "party"],
+    "image": "https://media.istockphoto.com/id/1158860092/photo/happy-businesswoman-in-formal-clothing.jpg?s=612x612&w=0&k=20&c=eiDv1qYWuSG9qwmH2D8eMxEoaBw4JQBfMPpYW8UROZU="
+  },
+  {
+    "id": "p2",
+    "title": "White Sneakers",
+    "price": 1499,
+    "brand": "Stride",
+    "category": "Footwear",
+    "color": "white",
+    "tags": ["casual", "sneakers"],
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQGVQSW2zz-iB_1SF1XuMM2mV1t3ZU9wyCC4KpkrQ2FesZxKG7tgNOx9TjdINxCdwALcSKJpm8HVP8p6KNYsJCYUeShs1tbddlDozShG9rjXkxSwOV_T1DJ-No"
+  },
+  {
+    "id": "p3",
+    "title": "Blue Denim Jacket",
+    "price": 2199,
+    "brand": "UrbanCo",
+    "category": "Apparel",
+    "color": "blue",
+    "tags": ["denim", "casual"],
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR7l8oRMb3OexYVl6EmpHPrevrxKIzVvT_XS9pKu6PRA3Tz9W4cu0jL0uk9EenasD6ZA90HPk0OAqOYZruqQS9qRmBzLXfag0NL7n-4BJX6OQ_EFnrVv8OR9A&usqp=CAc"
+  },
+  {
+    "id": "p4",
+    "title": "Red Heels",
+    "price": 1999,
+    "brand": "Viva",
+    "category": "Footwear",
+    "color": "red",
+    "tags": ["heels", "party"],
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQIgajBFMSm4pvEmvAD3W3DR9da38ueqwEEGAZ5yKAab2sfkN0TMKge2-PbPqgl6ifwsWckRGBTle7I5D_Zz9FmaHumVpFPpbtFyjrdjQPRyJHVw2SdAGh7q6Yak2Ex5BsAtO99vY9H&usqp=CAc"
+  },
+  {
+    "id": "p5",
+    "title": "Grey Hoodie",
+    "price": 1299,
+    "brand": "CozyWear",
+    "category": "Apparel",
+    "color": "grey",
+    "tags": ["hoodie", "winter"],
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQDT21t0BGh-xlvSy_Kl7In0BM0XH84MiAaWm3fIqnFNlruQblzDUij_3DH5APQNA5K8c0EdMwXvIkfgtqyHGIj4j-uD298M3KrCtGrC14&usqp=CAc"
+  },
+  {
+    "id": "p6",
+    "title": "Black Running Shoes",
+    "price": 2499,
+    "brand": "SprintX",
+    "category": "Footwear",
+    "color": "black",
+    "tags": ["sports", "running"],
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQL2Ybphk7tEgFHnrrAonReXJH4tg-aDSv3uaguFoQVRndn2xdSqsFbUG9rJGTXxBYL4rn5wdJYcu12BZSaqeVoFYRfFaUd4Zdyw0JhlWbdZ33a1RDtQvWD42ZKaVwLRUlH8U72V10&usqp=CAc"
+  }
+]
